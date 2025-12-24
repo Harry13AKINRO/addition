@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(45deg, rgb(18, 30, 201), rgb(44, 238, 212));
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+section{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.calcul{
+    display: flex;
+    margin-bottom: 15px;
+}
+.calcul h1{
+    color: white;
+    font-size: 50px;
+    margin: 0 20px;
+}
+h2{
+    color: white;
+    margin: 10px 0;
+}
+section input[type="number"]{
+    padding: 10px 0;
+    border: 0;
+    outline: 0;
+    color: white;
+    border-bottom: 2px solid white;
+    background-color: transparent;
+    margin-bottom: 30px;
+}
+section input[type="submit"]{
+    margin-bottom: 30px;
+    padding: 7px 14px;
+    color: white;
+    background-color: rgb(30, 30, 238);
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+section input[type="submit"]:hover{
+    transform: scale(1.05);
+    letter-spacing: 0;
+    background: linear-gradient(45deg, rgb(30, 30, 238), rgb(196, 40, 196));
+}
+.message{
+    color: white;
+    padding: 5px 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+.score{
+    font-size: 25px;
+    color: white;
+    text-align: center;
+}
+a{
+    color: white;
+    text-decoration: 0;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 3px;
+    background-color: rgb(4, 155, 243);
+    margin-top: 30px;
+    display: none;
+}
+span{
+    font-size: 100px;
+}
